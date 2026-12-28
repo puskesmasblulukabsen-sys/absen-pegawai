@@ -8,7 +8,7 @@
  * 4. Deploy sebagai Web App dengan akses: "Anyone" (Siapa saja).
  */
 
-const SPREADSHEET_ID = SpreadsheetApp.getActiveSpreadsheet().getId();
+const SPREADSHEET_ID = SpreadsheetApp.getActiveSpreadsheet(1Jv6vQN3TgEwqTS6_etisOfgOEMRA5DpNtwulywnTMsM).getId();
 
 /**
  * FUNGSI SETUP OTOMATIS:
