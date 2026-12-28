@@ -26,9 +26,7 @@ function setupSheets() {
   usersSheet.appendRow(['id', 'nama', 'username', 'password', 'role', 'status']);
   // Seed Akun Default
   usersSheet.appendRow(['USR-1000', 'Administrator Balisai', 'admin', 'admin123', 'admin', 'aktif']);
-  usersSheet.appendRow(['USR-1001', 'John Doe Staff', 'user', 'user123', 'user', 'aktif']);
-  usersSheet.appendRow(['USR-1002', 'Alice Smith Staff', 'alice', 'user123', 'user', 'aktif']);
-
+  
   // 2. Setup Sheet ABSENSI
   let absensiSheet = ss.getSheetByName('ABSENSI');
   if (!absensiSheet) {
